@@ -1,6 +1,6 @@
 # RNAview User Manual
 
-**Version 1.0.0**
+**Version 1.0.1**
 
 A Comprehensive Python Package for RNA Structure Visualization and Analysis
 
