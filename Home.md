@@ -1041,4 +1041,4 @@ If you use RNAview in your research, please cite:
 
 ---
 
-*RNAview User Manual v1.0.0*
+*RNAview User Manual v1.0.1*
